@@ -1,0 +1,907 @@
+[
+ {
+  "code": "WACH",
+  "name": "Atlantic Coast at Wachapreague",
+  "network": "NOAA",
+  "jurisdiction": "Accomack County",
+  "lat": 37.6083,
+  "lon": -75.685,
+  "noaaId": "8631044",
+  "lid": "WAHV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/WAHV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/noaa/wach/index.php",
+  "lastForecast": "2026-06-12T12:13:06.000Z",
+  "mllwMinusNavd": 2.61,
+  "floodLevels": {
+   "MLLW": {
+    "action": 5.99,
+    "minor": 6.5,
+    "moderate": 7.5,
+    "major": 7.99,
+    "record": 9.5
+   },
+   "NAVD": {
+    "action": 3.38,
+    "minor": 3.89,
+    "moderate": 4.89,
+    "major": 5.38,
+    "record": 6.89
+   }
+  },
+  "datums": {
+   "MLLW": {
+    "MHHW": 4.48,
+    "HAT": null
+   },
+   "NAVD": {
+    "MHHW": 1.87,
+    "HAT": null
+   }
+  }
+ },
+ {
+  "code": "USBM",
+  "name": "Bells Mill Creek, Elizabeth River South Branch, Chesapeake",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.71332,
+  "lon": -76.267,
+  "noaaId": null,
+  "lid": null,
+  "gaugeUrl": null,
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/usbm/index.php",
+  "lastForecast": "2026-06-12T12:12:47.000Z",
+  "mllwMinusNavd": 1.65
+ },
+ {
+  "code": "USBK",
+  "name": "Brick Kiln Creek near Poquoson",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 37.105,
+  "lon": -76.3853,
+  "noaaId": null,
+  "lid": "BKNV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/BKNV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/usbk/index.php",
+  "lastForecast": "2026-06-12T12:12:47.000Z",
+  "usgsId": "167862550",
+  "mllwMinusNavd": 1.65
+ },
+ {
+  "code": "CBBT",
+  "name": "CBBT Chesapeake Channel",
+  "network": "NOAA",
+  "jurisdiction": "City of Virginia Beach",
+  "lat": 37.0329,
+  "lon": -76.0833,
+  "noaaId": "8638901",
+  "lid": "CHBV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/CHBV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/noaa/cbbt/index.php",
+  "forecastStale": true,
+  "lastForecast": "2022-06-25T15:21:54.000Z",
+  "mllwMinusNavd": 0,
+  "floodLevels": {
+   "MLLW": {
+    "action": null,
+    "minor": 4.83,
+    "moderate": 5.33,
+    "major": 5.83,
+    "record": 7.54
+   },
+   "NAVD": {
+    "action": null,
+    "minor": 4.83,
+    "moderate": 5.33,
+    "major": 5.83,
+    "record": 7.54
+   }
+  },
+  "datums": {
+   "MLLW": {
+    "MHHW": 3.01,
+    "HAT": null
+   },
+   "NAVD": {
+    "MHHW": 3.01,
+    "HAT": null
+   }
+  }
+ },
+ {
+  "code": "BISH",
+  "name": "Chesapeake Bay at Bishops Head",
+  "network": "NOAA",
+  "jurisdiction": null,
+  "lat": 38.22,
+  "lon": -76.0383,
+  "noaaId": "8571421",
+  "lid": "BISM2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/BISM2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/noaa/bish/index.php",
+  "lastForecast": "2026-06-12T12:12:40.000Z",
+  "mllwMinusNavd": 1.21,
+  "datums": {
+   "MLLW": {
+    "MHHW": 2.06,
+    "HAT": null
+   },
+   "NAVD": {
+    "MHHW": 0.85,
+    "HAT": null
+   }
+  },
+  "floodLevels": {
+   "MLLW": {
+    "action": null,
+    "minor": 3.19,
+    "moderate": 3.69,
+    "major": 4.19,
+    "record": null
+   },
+   "NAVD": {
+    "action": null,
+    "minor": 1.98,
+    "moderate": 2.48,
+    "major": 2.98,
+    "record": null
+   }
+  }
+ },
+ {
+  "code": "WMPT",
+  "name": "Chesapeake Bay at Windmill Point",
+  "network": "NOAA",
+  "jurisdiction": "Lancaster County",
+  "lat": 37.615,
+  "lon": -76.29,
+  "noaaId": "8636580",
+  "lid": "WNDV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/WNDV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/noaa/wmpt/index.php",
+  "lastForecast": "2026-06-12T11:12:54.000Z",
+  "mllwMinusNavd": 1.18,
+  "floodLevels": {
+   "MLLW": {
+    "action": 2.55,
+    "minor": 3.05,
+    "moderate": 3.55,
+    "major": 4.05,
+    "record": 5.14
+   },
+   "NAVD": {
+    "action": 1.37,
+    "minor": 1.87,
+    "moderate": 2.37,
+    "major": 2.87,
+    "record": 3.96
+   }
+  },
+  "datums": {
+   "MLLW": {
+    "MHHW": 1.39,
+    "HAT": null
+   },
+   "NAVD": {
+    "MHHW": 0.21,
+    "HAT": null
+   }
+  }
+ },
+ {
+  "code": "KIPT",
+  "name": "Chesapeake Bay near Kiptopeke",
+  "network": "NOAA",
+  "jurisdiction": "Northampton County",
+  "lat": 37.165,
+  "lon": -75.9883,
+  "noaaId": "8632200",
+  "lid": "KPTV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/KPTV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/noaa/kipt/index.php",
+  "lastForecast": "2026-06-12T12:12:42.000Z",
+  "mllwMinusNavd": 1.9,
+  "floodLevels": {
+   "MLLW": {
+    "action": 3.99,
+    "minor": 4.5,
+    "moderate": 5,
+    "major": 5.49,
+    "record": 7.1
+   },
+   "NAVD": {
+    "action": 2.09,
+    "minor": 2.6,
+    "moderate": 3.1,
+    "major": 3.59,
+    "record": 5.2
+   }
+  },
+  "datums": {
+   "MLLW": {
+    "MHHW": 2.94,
+    "HAT": null
+   },
+   "NAVD": {
+    "MHHW": 1.04,
+    "HAT": null
+   }
+  }
+ },
+ {
+  "code": "YRCG",
+  "name": "Chesapeake Bay near Yorktown",
+  "network": "NOAA",
+  "jurisdiction": "York County",
+  "lat": 37.2267,
+  "lon": -76.4783,
+  "noaaId": "8637689",
+  "lid": "YKTV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/YKTV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/noaa/yrcg/index.php",
+  "lastForecast": "2026-06-12T11:12:55.000Z",
+  "mllwMinusNavd": 1.53,
+  "floodLevels": {
+   "MLLW": {
+    "action": 4,
+    "minor": 4.5,
+    "moderate": 5,
+    "major": 5.5,
+    "record": null
+   },
+   "NAVD": {
+    "action": 2.47,
+    "minor": 2.97,
+    "moderate": 3.47,
+    "major": 3.97,
+    "record": null
+   }
+  },
+  "datums": {
+   "MLLW": {
+    "MHHW": 2.58,
+    "HAT": null
+   },
+   "NAVD": {
+    "MHHW": 1.05,
+    "HAT": null
+   }
+  }
+ },
+ {
+  "code": "GS01",
+  "name": "Chickahominy River at Mamanahunt",
+  "network": "StormSense",
+  "jurisdiction": "Chickahominy Tribe",
+  "lat": 37.3885,
+  "lon": -76.9316,
+  "noaaId": null,
+  "lid": "GS01",
+  "gaugeUrl": null,
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/stormsense/gs01/index.php",
+  "lastForecast": "2026-06-12T11:12:56.000Z",
+  "usgsId": "N/A",
+  "mllwMinusNavd": 1.65,
+  "floodLevels": {
+   "MLLW": {
+    "action": 3.5,
+    "minor": 4,
+    "moderate": 5.5,
+    "major": 7,
+    "record": null
+   },
+   "NAVD": {
+    "action": 1.85,
+    "minor": 2.35,
+    "moderate": 3.85,
+    "major": 5.35,
+    "record": null
+   }
+  }
+ },
+ {
+  "code": "USCB",
+  "name": "Chincoteague Bay Inlet at Chincoteague, VA",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 37.902389,
+  "lon": -75.407889,
+  "noaaId": null,
+  "lid": null,
+  "gaugeUrl": null,
+  "pageUrl": null,
+  "lastForecast": "2026-06-12T12:12:58.000Z",
+  "usgsId": "01484746",
+  "mllwMinusNavd": 2
+ },
+ {
+  "code": "USBB",
+  "name": "Dawley Corners, Beggars Bridge Creek, Virginia Beach",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.67980556,
+  "lon": -75.984,
+  "noaaId": null,
+  "lid": null,
+  "gaugeUrl": null,
+  "pageUrl": null,
+  "lastForecast": "2026-06-12T12:12:45.000Z",
+  "usgsId": "0204300267",
+  "mllwMinusNavd": 1.65
+ },
+ {
+  "code": "USBC",
+  "name": "Elizabeth River at Bailey Creek near Chesapeake",
+  "network": "USGS",
+  "jurisdiction": "City of Chesapeake",
+  "lat": 36.8057,
+  "lon": -76.4087,
+  "noaaId": null,
+  "lid": "BLYV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/BLYV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/usbc/index.php",
+  "lastForecast": "2026-06-12T12:12:46.000Z",
+  "usgsId": "204288905",
+  "mllwMinusNavd": 1.65,
+  "floodLevels": {
+   "MLLW": {
+    "action": 5,
+    "minor": 5.5,
+    "moderate": 6.5,
+    "major": 7,
+    "record": null
+   },
+   "NAVD": {
+    "action": 3.35,
+    "minor": 3.85,
+    "moderate": 4.85,
+    "major": 5.35,
+    "record": null
+   }
+  }
+ },
+ {
+  "code": "MNPT",
+  "name": "Elizabeth River near Money Point",
+  "network": "NOAA",
+  "jurisdiction": "City of Chesapeake",
+  "lat": 36.7783,
+  "lon": -76.3017,
+  "noaaId": "8639348",
+  "lid": "MNPV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/MNPV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/noaa/mnpt/index.php",
+  "forecastStale": true,
+  "lastForecast": "2022-06-25T15:21:57.000Z",
+  "mllwMinusNavd": 1.77,
+  "floodLevels": {
+   "MLLW": {
+    "action": 4.51,
+    "minor": 5.01,
+    "moderate": 6.01,
+    "major": 7.01,
+    "record": null
+   },
+   "NAVD": {
+    "action": 2.74,
+    "minor": 3.24,
+    "moderate": 4.24,
+    "major": 5.24,
+    "record": null
+   }
+  },
+  "datums": {
+   "MLLW": {
+    "MHHW": 3.2,
+    "HAT": null
+   },
+   "NAVD": {
+    "MHHW": 1.43,
+    "HAT": null
+   }
+  }
+ },
+ {
+  "code": "USPT",
+  "name": "Elizabeth River near Pinehurst in Portsmouth",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.8436,
+  "lon": -76.3647,
+  "noaaId": "2042893",
+  "lid": "ELZV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/ELZV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/uspt/index.php",
+  "lastForecast": "2026-06-12T12:12:55.000Z",
+  "mllwMinusNavd": 1.65
+ },
+ {
+  "code": "USHR",
+  "name": "Hampton River near Hampton",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 37.0332,
+  "lon": -76.3367,
+  "noaaId": null,
+  "lid": "HMNV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/HMNV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/ushr/index.php",
+  "lastForecast": "2026-06-12T12:12:59.000Z",
+  "usgsId": "204289985",
+  "mllwMinusNavd": 1.64
+ },
+ {
+  "code": "USFM",
+  "name": "James River at Fort Monroe",
+  "network": "USGS",
+  "jurisdiction": "City of Hampton",
+  "lat": 37.0019,
+  "lon": -76.315,
+  "noaaId": null,
+  "lid": "FTMV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/FTMV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/usfm/index.php",
+  "lastForecast": "2026-06-12T12:12:59.000Z",
+  "usgsId": "204289994",
+  "mllwMinusNavd": 1.64,
+  "floodLevels": {
+   "MLLW": {
+    "action": 4,
+    "minor": 4.5,
+    "moderate": 5.5,
+    "major": 6.5,
+    "record": 6.42
+   },
+   "NAVD": {
+    "action": 2.36,
+    "minor": 2.86,
+    "moderate": 3.86,
+    "major": 4.86,
+    "record": 4.78
+   }
+  }
+ },
+ {
+  "code": "USJT",
+  "name": "James River at Jamestown/Scotland Ferry",
+  "network": "USGS",
+  "jurisdiction": "James City County",
+  "lat": 37.207,
+  "lon": -76.763,
+  "noaaId": "2042770",
+  "lid": "JSFV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/JSFV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/usjt/index.php",
+  "lastForecast": "2026-06-12T12:12:48.000Z",
+  "mllwMinusNavd": 1.11,
+  "floodLevels": {
+   "MLLW": {
+    "action": 3,
+    "minor": 3.5,
+    "moderate": 4.5,
+    "major": 5,
+    "record": null
+   },
+   "NAVD": {
+    "action": 1.89,
+    "minor": 2.39,
+    "moderate": 3.39,
+    "major": 3.89,
+    "record": null
+   }
+  }
+ },
+ {
+  "code": "SWPT",
+  "name": "James River at Sewells Point",
+  "network": "NOAA",
+  "jurisdiction": "City of Norfolk",
+  "lat": 36.9467,
+  "lon": -76.33,
+  "noaaId": "8638610",
+  "lid": "SWPV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/SWPV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/noaa/swpt/index.php",
+  "lastForecast": "2026-06-12T12:12:43.000Z",
+  "mllwMinusNavd": 1.61,
+  "floodLevels": {
+   "MLLW": {
+    "action": 4,
+    "minor": 4.5,
+    "moderate": 5.5,
+    "major": 6.5,
+    "record": 8.02
+   },
+   "NAVD": {
+    "action": 2.39,
+    "minor": 2.89,
+    "moderate": 3.89,
+    "major": 4.89,
+    "record": 6.41
+   }
+  },
+  "datums": {
+   "MLLW": {
+    "MHHW": 2.76,
+    "HAT": null
+   },
+   "NAVD": {
+    "MHHW": 1.15,
+    "HAT": null
+   }
+  }
+ },
+ {
+  "code": "USLR",
+  "name": "Lake Rudee near Bells Rd in Virginia Beach",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.8247,
+  "lon": -75.9853,
+  "noaaId": null,
+  "lid": "LRBV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/LRBV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/uslr/index.php",
+  "lastForecast": "2026-06-12T12:12:51.000Z",
+  "usgsId": "204297575",
+  "mllwMinusNavd": 1.65
+ },
+ {
+  "code": "USAR",
+  "name": "Little Annemessex at Crisfield, MD",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 37.9784722,
+  "lon": -75.86375,
+  "noaaId": null,
+  "lid": null,
+  "gaugeUrl": null,
+  "pageUrl": null,
+  "lastForecast": "2026-06-12T12:12:44.000Z",
+  "usgsId": "01485755",
+  "mllwMinusNavd": 1.17
+ },
+ {
+  "code": "USLN",
+  "name": "Little Neck Creek at Pinewood Rd in Virginia Beach",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.8593,
+  "lon": -76.9845,
+  "noaaId": null,
+  "lid": "LTCV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/LTCV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/usln/index.php",
+  "lastForecast": "2026-06-12T12:12:50.000Z",
+  "usgsId": "204295505",
+  "mllwMinusNavd": 1.65
+ },
+ {
+  "code": "USLB",
+  "name": "London Bridge Creek at Route 58 in VA Beach",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.841,
+  "lon": -76.057,
+  "noaaId": null,
+  "lid": "LONV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/LONV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/uslb/index.php",
+  "lastForecast": "2026-06-12T12:12:49.000Z",
+  "usgsId": "204293125",
+  "mllwMinusNavd": 1.64
+ },
+ {
+  "code": "USLI",
+  "name": "Lynnhaven River near Lynnhaven Inlet",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.9066,
+  "lon": -76.0956,
+  "noaaId": null,
+  "lid": "LHNV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/LHNV2",
+  "pageUrl": null,
+  "forecastStale": true,
+  "lastForecast": "2019-12-25T09:52:50.000Z",
+  "usgsId": "204292275",
+  "mllwMinusNavd": 1.65
+ },
+ {
+  "code": "USNR",
+  "name": "Nansemond River at Rte 460 at Suffolk, VA",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.739111,
+  "lon": -76.58275,
+  "noaaId": null,
+  "lid": null,
+  "gaugeUrl": null,
+  "pageUrl": null,
+  "lastForecast": "2026-06-12T12:13:02.000Z",
+  "usgsId": "02042822",
+  "mllwMinusNavd": 2.11
+ },
+ {
+  "code": "USSF",
+  "name": "Nansemond River at Suffolk",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.7392,
+  "lon": -76.5828,
+  "noaaId": "2042822",
+  "lid": "NMDV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/NMDV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/ussf/index.php",
+  "lastForecast": "2026-06-12T12:13:05.000Z",
+  "mllwMinusNavd": 1.65
+ },
+ {
+  "code": "USSB",
+  "name": "Nassawadox Creek AB Church CRK NR Silver Beach, VA",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 37.47722,
+  "lon": -75.93388,
+  "noaaId": null,
+  "lid": null,
+  "gaugeUrl": null,
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/ussb/index.php",
+  "lastForecast": "2026-06-12T12:13:03.000Z",
+  "mllwMinusNavd": 1.3
+ },
+ {
+  "code": "USNC",
+  "name": "New Market Creek near Hampton",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 37.045,
+  "lon": -76.3678,
+  "noaaId": null,
+  "lid": "NMCV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/NMCV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/usnc/index.php",
+  "lastForecast": "2026-06-12T12:13:01.000Z",
+  "usgsId": "167892964",
+  "mllwMinusNavd": 1.65
+ },
+ {
+  "code": "USNW",
+  "name": "Northwest River, Chesapeake",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.56999,
+  "lon": -76.19699,
+  "noaaId": null,
+  "lid": null,
+  "gaugeUrl": null,
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/usnw/index.php",
+  "lastForecast": "2026-06-12T12:12:52.000Z",
+  "mllwMinusNavd": 1.65
+ },
+ {
+  "code": "GS02",
+  "name": "Pamunkey River at Lay Landing Rd",
+  "network": "StormSense",
+  "jurisdiction": "Pamunkey Tribe",
+  "lat": 37.5761,
+  "lon": -76.9924,
+  "noaaId": null,
+  "lid": "GS02",
+  "gaugeUrl": null,
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/stormsense/gs02/index.php",
+  "lastForecast": "2026-06-12T11:12:55.000Z",
+  "usgsId": "N/A",
+  "mllwMinusNavd": 1.86,
+  "floodLevels": {
+   "MLLW": {
+    "action": 3.5,
+    "minor": 4,
+    "moderate": 5.5,
+    "major": 7,
+    "record": null
+   },
+   "NAVD": {
+    "action": 1.64,
+    "minor": 2.14,
+    "moderate": 3.64,
+    "major": 5.14,
+    "record": null
+   }
+  }
+ },
+ {
+  "code": "LEWI",
+  "name": "Potomac River at Lewisetta",
+  "network": "NOAA",
+  "jurisdiction": "Northumberland County",
+  "lat": 37.995,
+  "lon": -76.465,
+  "noaaId": "8635750",
+  "lid": "LWTV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/LWTV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/noaa/lewi/index.php",
+  "lastForecast": "2026-06-12T12:12:57.000Z",
+  "mllwMinusNavd": 0.83,
+  "floodLevels": {
+   "MLLW": {
+    "action": 2.5,
+    "minor": 3,
+    "moderate": 3.5,
+    "major": 4,
+    "record": 5.47
+   },
+   "NAVD": {
+    "action": 1.67,
+    "minor": 2.17,
+    "moderate": 2.67,
+    "major": 3.17,
+    "record": 4.64
+   }
+  },
+  "datums": {
+   "MLLW": {
+    "MHHW": 1.51,
+    "HAT": null
+   },
+   "NAVD": {
+    "MHHW": 0.68,
+    "HAT": null
+   }
+  }
+ },
+ {
+  "code": "USPA",
+  "name": "Princess Anne Bridge, Elizabeth River East Branch, Virginia Beach",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.82754,
+  "lon": -76.16468,
+  "noaaId": null,
+  "lid": null,
+  "gaugeUrl": null,
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/uspa/index.php",
+  "lastForecast": "2026-06-12T12:12:53.000Z",
+  "mllwMinusNavd": 1.65
+ },
+ {
+  "code": "USPF",
+  "name": "Pungo Ferry, North Landing River, Virginia Beach",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.61816667,
+  "lon": -76.0463333,
+  "noaaId": null,
+  "lid": null,
+  "gaugeUrl": null,
+  "pageUrl": null,
+  "lastForecast": "2026-06-12T12:12:54.000Z",
+  "usgsId": "02043269",
+  "mllwMinusNavd": 1.64
+ },
+ {
+  "code": "USSC",
+  "name": "Starling Creek at Port of Saxis at Saxis, VA",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 37.918828,
+  "lon": -75.727539,
+  "noaaId": null,
+  "lid": null,
+  "gaugeUrl": null,
+  "pageUrl": null,
+  "lastForecast": "2026-06-12T12:13:04.000Z",
+  "usgsId": "01484938",
+  "mllwMinusNavd": 1.39
+ },
+ {
+  "code": "USTC",
+  "name": "Thalia Creek at Route 58 in Thalia",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.8432,
+  "lon": -76.1244,
+  "noaaId": null,
+  "lid": "THAV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/THAV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/ustc/index.php",
+  "lastForecast": "2026-06-12T12:12:56.000Z",
+  "usgsId": "204291317",
+  "mllwMinusNavd": 1.65
+ },
+ {
+  "code": "DAHL",
+  "name": "Upper Machodoc Creek near Dahlgren",
+  "network": "NOAA",
+  "jurisdiction": "King George County",
+  "lat": 38.3197,
+  "lon": -77.0367,
+  "noaaId": "8635027",
+  "lid": "NCDV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/NCDV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/noaa/dahl/index.php",
+  "lastForecast": "2026-06-12T12:12:41.000Z",
+  "mllwMinusNavd": 1.04,
+  "floodLevels": {
+   "MLLW": {
+    "action": null,
+    "minor": 3.5,
+    "moderate": 5,
+    "major": 7.01,
+    "record": 5.64
+   },
+   "NAVD": {
+    "action": null,
+    "minor": 2.46,
+    "moderate": 3.96,
+    "major": 5.97,
+    "record": 4.6
+   }
+  },
+  "datums": {
+   "MLLW": {
+    "MHHW": 1.91,
+    "HAT": null
+   },
+   "NAVD": {
+    "MHHW": 0.87,
+    "HAT": null
+   }
+  }
+ },
+ {
+  "code": "WADC",
+  "name": "Washington Channel at SW Waterfront",
+  "network": "NOAA",
+  "jurisdiction": "Washington DC",
+  "lat": 38.8733,
+  "lon": -77.0211,
+  "noaaId": "8594900",
+  "lid": "WASD2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/WASD2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/noaa/wadc/index.php",
+  "lastForecast": "2026-06-12T12:13:07.000Z",
+  "mllwMinusNavd": 1.4,
+  "floodLevels": {
+   "MLLW": {
+    "action": null,
+    "minor": 5.3,
+    "moderate": 6.5,
+    "major": 7,
+    "record": null
+   },
+   "NAVD": {
+    "action": null,
+    "minor": 3.9,
+    "moderate": 5.1,
+    "major": 5.6,
+    "record": null
+   }
+  },
+  "datums": {
+   "MLLW": {
+    "MHHW": 3.17,
+    "HAT": null
+   },
+   "NAVD": {
+    "MHHW": 1.77,
+    "HAT": null
+   }
+  }
+ },
+ {
+  "code": "USMB",
+  "name": "West Neck Creek near Mapleton",
+  "network": "USGS",
+  "jurisdiction": null,
+  "lat": 36.7884,
+  "lon": -76.0708,
+  "noaaId": "2043155",
+  "lid": "WNCV2",
+  "gaugeUrl": "https://water.noaa.gov/gauges/WNCV2",
+  "pageUrl": "https://www.vims.edu/bayinfo/tidewatch/locations/usgs/usmb/index.php",
+  "lastForecast": "2026-06-12T12:13:00.000Z",
+  "mllwMinusNavd": 1.65
+ }
+]

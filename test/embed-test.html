@@ -1,0 +1,41 @@
+<!doctype html>
+<!-- Fixture mimicking a W&M Cascade CMS page: old jQuery in scope, opinionated
+     global styles, and a constrained content column. The dashboard bundle must
+     render correctly inside #main_content without fighting the host page. -->
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fake Cascade page — Tidewatch embed test</title>
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..700&family=Public+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      /* deliberately hostile host styles, like a real CMS theme */
+      body {
+        font-family: 'Comic Sans MS', cursive;
+        background: #ffffff;
+        color: #333;
+        margin: 0;
+      }
+      h1, h2 { color: #115740; font-family: Georgia, serif; }
+      img { max-width: 100%; border: 3px solid red; }
+      .site-header { background: #115740; color: #fff; padding: 18px 24px; }
+      #main_content { max-width: 900px; margin: 0 auto; padding: 24px; }
+      button { background: pink; }
+    </style>
+    <link rel="stylesheet" href="/dist-embed/tidewatch.css" />
+  </head>
+  <body>
+    <div class="site-header"><strong>VIMS</strong> — Virginia Institute of Marine Science (fake Cascade chrome)</div>
+    <div id="main_content">
+      <h2>Tidewatch Forecasts</h2>
+      <p>Some CMS-authored intro text above the embed.</p>
+      <div id="tidewatch-dashboard"></div>
+      <p>Some CMS-authored text below the embed.</p>
+    </div>
+    <script src="/dist-embed/tidewatch-dashboard.js"></script>
+  </body>
+</html>
