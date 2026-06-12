@@ -94,8 +94,10 @@ export default function ForecastChart({
           yAxis: from,
           lineStyle: { color: SEVERITY_COLOR[key], type: 'dashed', width: 1.3 },
           label: {
-            formatter: `${label} · ${from} ft`,
-            position: 'insideEndTop',
+            // left side: the peak pin lives at the forecast peak, usually
+            // near the right edge and right at these levels when it matters
+            formatter: `${label} · ${r1(from)} ft`,
+            position: 'insideStartTop',
             color: SEVERITY_COLOR[key],
             fontSize: 11,
             fontWeight: 'bold',
@@ -108,8 +110,8 @@ export default function ForecastChart({
         yAxis: hat,
         lineStyle: { color: INK_SOFT, type: 'dotted', width: 1.3 },
         label: {
-          formatter: `Highest astronomical tide · ${hat} ft`,
-          position: 'insideEndTop',
+          formatter: `Highest astronomical tide · ${r1(hat)} ft`,
+          position: 'insideStartTop',
           color: INK_SOFT,
           fontSize: 11,
         },
@@ -179,12 +181,21 @@ export default function ForecastChart({
     return {
       animationDuration: 350,
       series,
-      grid: { left: 48, right: 18, top: 26, bottom: 58, containLabel: false },
+      grid: { left: 48, right: 18, top: 26, bottom: range === '30d' ? 80 : 58, containLabel: false },
       legend: {
         bottom: 0,
         icon: 'roundRect',
         itemWidth: 16,
         itemHeight: 4,
+        data: [
+          {
+            // dashed swatch to match the dashed tide line on the chart
+            name: 'Normal tide (predicted)',
+            icon: 'path://M0,0 h8 v4 h-8 z M12,0 h8 v4 h-8 z M24,0 h8 v4 h-8 z',
+          },
+          { name: 'Observed water level' },
+          { name: 'VIMS forecast' },
+        ],
         textStyle: { color: INK, fontSize: 12, fontFamily: 'inherit' },
       },
       xAxis: {
@@ -238,7 +249,20 @@ export default function ForecastChart({
           return html
         },
       },
-      dataZoom: range === '30d' ? [{ type: 'slider', bottom: 26, height: 16 }] : undefined,
+      dataZoom:
+        range === '30d'
+          ? [
+              {
+                type: 'slider',
+                left: 48,
+                right: 18,
+                bottom: 24,
+                height: 18,
+                showDetail: false,
+                brushSelect: false,
+              },
+            ]
+          : undefined,
     }
   }, [station, datum, range, forecast, obs, assessment, now])
 

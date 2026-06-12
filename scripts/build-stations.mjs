@@ -12,6 +12,7 @@
 //  - latestobs.csv                       -> long names + USGS site numbers
 //  - vims.edu station pages              -> page URL + coords fallback (ArcGIS iframe extent)
 //  - USGS NWIS site service              -> coords fallback by site number
+//  - FCC census-block API                -> locality for stations the webmap doesn't name
 //  - NOAA CO-OPS mdapi                   -> HAT/MHHW datums + flood levels (NOAA stations)
 //  - f36 MLLW vs NAVD first rows         -> per-station MLLW->NAVD offset (works for ALL
 //    stations: same series published in both datums, difference is the datum offset)
@@ -323,6 +324,26 @@ await mapLimit(
         )
       }
     }
+  },
+)
+
+// ---------- jurisdiction backfill: locality from coordinates ----------
+// the VIMS webmap only names a locality for stations with flood thresholds;
+// for the rest (mostly USGS gauges) look up the census county. Works for
+// over-water gauges too — census blocks extend over territorial water.
+await mapLimit(
+  stations.filter((s) => !s.jurisdiction && s.lat != null),
+  4,
+  async (s) => {
+    const j = await getJson(
+      `https://geo.fcc.gov/api/census/block/find?latitude=${s.lat}&longitude=${s.lon}&format=json`,
+    )
+    const county = j?.County?.name
+    if (!county) return
+    // match the VIMS style: "Hampton city" -> "City of Hampton"
+    s.jurisdiction = /\bcity$/i.test(county)
+      ? `City of ${county.replace(/\s+city$/i, '')}`
+      : county
   },
 )
 

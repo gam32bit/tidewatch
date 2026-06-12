@@ -48,12 +48,19 @@ export default function StatusCard({ station, assessment, datum }: Props) {
                 <dd>{fmtDayHour(assessment.peak.t)}</dd>
               </div>
               {assessment.surgeAtPeak != null && Math.abs(assessment.surgeAtPeak) >= 0.05 && (
-                <div className="twd-figure">
+                <div
+                  className="twd-figure"
+                  title="How much of the highest water is weather rather than tide: the VIMS forecast minus the normal predicted tide at that moment."
+                >
                   <dt>Weather’s share</dt>
                   <dd>
                     {assessment.surgeAtPeak > 0 ? '+' : '−'}
                     {Math.abs(assessment.surgeAtPeak).toFixed(1)} ft{' '}
-                    <small>wind &amp; pressure</small>
+                    <small>
+                      {assessment.surgeAtPeak > 0
+                        ? 'extra water pushed in by wind & weather'
+                        : 'water pushed out by wind & weather'}
+                    </small>
                   </dd>
                 </div>
               )}

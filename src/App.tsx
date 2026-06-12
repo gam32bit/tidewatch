@@ -151,8 +151,8 @@ export default function App() {
               </div>
               <span className="twd-datum-hint">
                 {datum === 'MLLW'
-                  ? 'Heights above the average lowest tide — what boaters and tide tables use.'
-                  : 'Heights above a fixed land-survey reference — what flood maps and elevation certificates use.'}
+                  ? 'MLLW means heights above the average lowest tide — what boaters and tide tables use.'
+                  : 'NAVD88 means heights above a fixed land-survey benchmark — what flood maps and elevation certificates use.'}
               </span>
             </div>
 
